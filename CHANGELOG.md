@@ -1,5 +1,13 @@
 # Changelog
 
+## v3.4.5 (2026-12-22)
+
+**Web sitesi taşıma, güncelleme ve macOS desteği.**
+
+- **Web sitesi**: `can-5.github.io/foxai-browser/download.html` ana indirme sayfası olarak taşındı; `index.html` yönlendirmeyle eşliyor.
+- **Güncelleme**: `version.txt` ve web sitesi sabitleri `v3.4.5`'e senkronize edildi; CHANGELOG güncellendi.
+- **macOS desteği**: İndirme sayfasına macOS (Intel + Apple Silicon) kartı eklendi; `build-macos/build.sh` sürümü `3.4.5'e çekildi.
+
 ## v3.0.0 (2026-08-24)
 
 **🚀 FoxAI One — Mega Release.** 9 güncelleme tek pakette: mükemmel parmak izi, isteğe bağlı Tor ağı ve 7 ek iyileştirme.

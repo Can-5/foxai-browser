@@ -5,7 +5,7 @@
 set -euo pipefail
 
 # Configuration
-VERSION="3.1.0"
+VERSION="3.4.5"
 ESR_VERSION="140.0esr"
 ESR_URL="https://ftp.mozilla.org/pub/firefox/releases/140.0esr/mac/en-US/Firefox%20140.0esr.dmg"
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
